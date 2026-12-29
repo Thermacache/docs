@@ -1,5 +1,5 @@
-# docs
+# Retired
 
-Two charts from the November 2026 prototype work.
+This repository is no longer used. Its two charts show early prototype figures and targets, not measurements.
 
-Their numbers are not measurements: they come from early Colab notebooks, scripted simulations and engineering targets. Don't quote them. The only result measured on real GPUs so far: in December 2026, on two rented data-centre GPUs, ThermaCache matched SGLang's cache-aware router on response time and beat round-robin routing. The heat benefit hasn't been measured yet.
+Current results: [Thermacache/thermacache-results](https://github.com/Thermacache/thermacache-results).
